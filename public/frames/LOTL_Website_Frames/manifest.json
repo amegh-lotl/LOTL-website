@@ -1,0 +1,187 @@
+{
+  "desktop": {
+    "width": 1920,
+    "fpsSource": 48
+  },
+  "mobile": {
+    "width": 960,
+    "fpsSource": 24
+  },
+  "clips": [
+    {
+      "folder": "01_contour_lines",
+      "chapter": 1,
+      "chapterTitle": "The Land",
+      "desktopFrames": 151,
+      "mobileFrames": 76,
+      "pattern": "frame_%04d.webp",
+      "transitionIn": "continuous",
+      "scrollVh": 453
+    },
+    {
+      "folder": "02_light_beams",
+      "chapter": 2,
+      "chapterTitle": "Six who build",
+      "desktopFrames": 141,
+      "mobileFrames": 71,
+      "pattern": "frame_%04d.webp",
+      "transitionIn": "continuous",
+      "scrollVh": 423
+    },
+    {
+      "folder": "03_construction",
+      "chapter": 3,
+      "chapterTitle": "Infrastructure rises",
+      "desktopFrames": 219,
+      "mobileFrames": 110,
+      "pattern": "frame_%04d.webp",
+      "transitionIn": "continuous",
+      "scrollVh": 657
+    },
+    {
+      "folder": "04_buildings_complete",
+      "chapter": 3,
+      "chapterTitle": null,
+      "desktopFrames": 239,
+      "mobileFrames": 120,
+      "pattern": "frame_%04d.webp",
+      "transitionIn": "continuous",
+      "scrollVh": 717
+    },
+    {
+      "folder": "05_pavilion",
+      "chapter": 4,
+      "chapterTitle": "The Stage",
+      "desktopFrames": 151,
+      "mobileFrames": 76,
+      "pattern": "frame_%04d.webp",
+      "transitionIn": "continuous",
+      "scrollVh": 453
+    },
+    {
+      "folder": "06_descent",
+      "chapter": 4,
+      "chapterTitle": null,
+      "desktopFrames": 383,
+      "mobileFrames": 192,
+      "pattern": "frame_%04d.webp",
+      "transitionIn": "continuous",
+      "scrollVh": 766
+    },
+    {
+      "folder": "07_into_aisle",
+      "chapter": 4,
+      "chapterTitle": null,
+      "desktopFrames": 381,
+      "mobileFrames": 191,
+      "pattern": "frame_%04d.webp",
+      "transitionIn": "continuous",
+      "scrollVh": 762
+    },
+    {
+      "folder": "08_rise_out",
+      "chapter": 4,
+      "chapterTitle": null,
+      "desktopFrames": 383,
+      "mobileFrames": 192,
+      "pattern": "frame_%04d.webp",
+      "transitionIn": "continuous",
+      "scrollVh": 766
+    },
+    {
+      "folder": "09_tower_rises_dusk",
+      "chapter": 5,
+      "chapterTitle": "The Address",
+      "desktopFrames": 267,
+      "mobileFrames": 134,
+      "pattern": "frame_%04d.webp",
+      "transitionIn": "continuous",
+      "scrollVh": 801
+    },
+    {
+      "folder": "10_fly_to_kc",
+      "chapter": 5,
+      "chapterTitle": null,
+      "desktopFrames": 383,
+      "mobileFrames": 192,
+      "pattern": "frame_%04d.webp",
+      "transitionIn": "continuous",
+      "scrollVh": 766
+    },
+    {
+      "folder": "11_material_library",
+      "chapter": 6,
+      "chapterTitle": "Inside",
+      "desktopFrames": 519,
+      "mobileFrames": 260,
+      "pattern": "frame_%04d.webp",
+      "transitionIn": "continuous",
+      "scrollVh": 1038
+    },
+    {
+      "folder": "12_conference_hall",
+      "chapter": 6,
+      "chapterTitle": null,
+      "desktopFrames": 383,
+      "mobileFrames": 192,
+      "pattern": "frame_%04d.webp",
+      "transitionIn": "continuous",
+      "scrollVh": 766
+    },
+    {
+      "folder": "14_community",
+      "chapter": 7,
+      "chapterTitle": "The League builds",
+      "desktopFrames": 199,
+      "mobileFrames": 100,
+      "pattern": "frame_%04d.webp",
+      "transitionIn": "continuous",
+      "scrollVh": 398
+    },
+    {
+      "folder": "15_clouds",
+      "chapter": 7,
+      "chapterTitle": null,
+      "desktopFrames": 383,
+      "mobileFrames": 192,
+      "pattern": "frame_%04d.webp",
+      "transitionIn": "continuous",
+      "scrollVh": 766
+    }
+  ],
+  "chapters": {
+    "1": {
+      "eyebrow": "LOTL INFRA · LEAGUE OF THE LAND",
+      "headline": "Everything, from *land* to *living.*",
+      "sub": "We bring the capital, the knowledge and the community to take a site from feasibility to a finished, furnished, inhabited place."
+    },
+    "2": {
+      "headline": "Six who build. *One link missing.*",
+      "sub": "Land owners, architects, brands, contractors, government and capital, in one circle."
+    },
+    "3": {
+      "headline": "₹1,200+ Cr of work alongside *the Government of Maharashtra.*",
+      "caption": "As of October 2026"
+    },
+    "4": {
+      "headline": "Where the community *meets.*",
+      "sub": "The Pune Design Show · SPOTLIGHT · INDEX in the Gulf"
+    },
+    "5": {
+      "headline": "The loop is closed. Now the ecosystem has *an address.*",
+      "sub": "Knowledge Center · Floors 3 & 4 · M3M Broadway, Gurugram · 1,00,000 sq ft · Opens 31 January 2027"
+    },
+    "6": {
+      "headline": "Architects design. Brands supply. *The League builds.*",
+      "sub": "850+ material racks · 195 categories · Walk My Plan · an event every week"
+    },
+    "7": {
+      "headline": "By 2030 the League builds. *By 2040 it leads.*",
+      "cta": {
+        "label": "Send us a note",
+        "href": "mailto:connect@lotlinfra.com"
+      }
+    }
+  },
+  "notes": "All transitions are baked into the frames (every clip starts where the previous one ends). Play clips straight on: no fades, wipes or blank screens in code. Optional: a contour-line overlay may sweep during the first 30 frames of 14_community."
+}

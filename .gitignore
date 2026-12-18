@@ -1,0 +1,15 @@
+node_modules
+dist
+.DS_Store
+*.local
+
+# Generated browser verification artifacts
+/tools/artifacts/
+
+# Local planning and verification notes
+/CODEX_PROMPT.md
+/FRAME_UPDATE_REPORT.md
+/LOTL_ClaudeCode_Prompt.md
+/LOTL_Frames_Update_v2_Prompt.md
+/LOTL_Scroll_Fix_v3_Prompt.md
+/REPORT.md
